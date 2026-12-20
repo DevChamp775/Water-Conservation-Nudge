@@ -61,10 +61,6 @@ Part	Content
 20f–20h	Income Sensitivity and Impact at Scale modules
 20i–20j	Upgrade Lab: recommendation engine and predictive intelligence
 21	The app
-<img width="1920" height="1200" alt="Screenshot 2026-12-20 161310" src="https://github.com/user-attachments/assets/cd742b14-d3d9-496a-9c3a-f13529a2aed5" />
-<img width="1920" height="1200" alt="Screenshot 2026-12-20 161402" src="https://github.com/user-attachments/assets/64aa58b3-37d7-4bb4-95da-ececab388f6c" />
-<img width="1920" height="1200" alt="Screenshot 2026-12-20 161423" src="https://github.com/user-attachments/assets/c3bb7248-5bee-4a59-8f67-48adf07e6e93" />
-
 
 ✨ Features
 📱 Citizen app (4 languages)
