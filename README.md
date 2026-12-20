@@ -230,12 +230,6 @@ The dashboard is protected by the staff PIN.
 :---:|:---:
 ![Leak AI](screenshots/25_leak_ai.png) | ![Notification centre](screenshots/26_notification_centre.png)
 
-**ℹ️ How it works**
-
-![How it works](screenshots/27_how_it_works.png)
-
-> The screenshots were taken in a test setup. The map tiles could not load there and notifications were in test mode; both work normally in Colab.
-
 ---
 
 ## 🧠 AI models
